@@ -44,3 +44,5 @@
   <li>Edit RPM_LEVELS to change list of available speeds</li>
   <li>Set direction in MOTORS to 0 or 1 to reverse a motor's direction</li>
 </ul>
+
+<h2>More information on hardware and the design process on hackster: https://www.hackster.io/zl206/pocketbeagle-pintograph-c307d3 </h2>
