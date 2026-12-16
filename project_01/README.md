@@ -6,7 +6,7 @@
 
 <p>main.py is a single Python script that runs on the PocketBeagle.</p>
 <ol>
-  <li>Reads the start/stop button on a GPIO pin (debounced).</li>
+  <li>It reads the start/stop button on a GPIO pin</li>
   <li>Reads each potentiometer through the on-board ADC and converts the reading into one of 10 speed settings.</li>
   <li>Converts the chosen speed (RPM) into a step frequency for the motor driver.</li>
   <li>Ramps the step frequency up gradually to avoid stalling the motor, and stops the motor immediately when stopping</li>
