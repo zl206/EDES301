@@ -13,6 +13,21 @@
   <li>Outputs the step frequency as a hardware PWM signal on the STEP pin of each A4988 driver.</li>
 </ol>
 
+<h2>Hardware</h2>
+<ul>
+  <li>Potentiometer A wiper --> P1_19 (AIN0)</li>
+  <li>Potentiometer B wiper --> P1_21 (AIN1)</li>
+  <li>Potentiometer outer legs --> P1_18 (1.8 V ADC reference) and P1_17 (ADC ground)</li>
+  <li>Start/stop button (other side to GND) --> P2_2 (GPIO)</li>
+  <li>Motor A driver STEP --> P1_36</li>
+  <li>Motor A driver DIR --> P2_4</li>
+  <li>Motor B driver STEP --> P2_1</li>
+  <li>Motor B driver DIR --> P2_6</li>
+  <li>Driver logic supply (VDD) --> 3.3V pin</li>
+</ul>
+
+<p>*Note: motors used are 28BYJ-48 stepper motors modified to bipolar format on A4988 drivers.</p>
+
 <h2>Running the Machine</h2>
 <ul>
   <li>Turning potentiometers A or B --> Selects the speed of motor A or B. Terminal prints this new setting </li>
