@@ -13,3 +13,19 @@
   <li>Outputs the step frequency as a hardware PWM signal on the STEP pin of each A4988 driver.</li>
 </ol>
 
+<h2>Running the Machine</h2>
+<ul>
+  <li>Turning potentiometers A or B --> Selects the speed of motor A or B. Terminal prints this new setting </li>
+  <li>Press the button --> Toggles between RUNNING and STOPPED states</li>
+  <li>Turn a potentiometer while running --> The motor changes speed. Increases are ramped gradually and decreases occur immediately.</li>
+  <li>Press button while running --> Both motors stop immediately</li>
+</ul>
+
+<h2>Speed Settings</h2>
+<p>The 10 different possible RPM values are: 0, 1, 2, 3, 4, 5, 6, 8, 10, 12</p>
+
+<h2>Settings you can Change</h2>
+<ul>
+  <li>Edit RPM_LEVELS to change list of available speeds</li>
+  <li>Set direction in MOTORS to 0 or 1 to reverse a motor's direction</li>
+</ul>
