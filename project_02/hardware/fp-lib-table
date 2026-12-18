@@ -1,4 +1,5 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "project_02") (type "KiCad") (uri "${KIPRJMOD}/project_02.pretty") (options "") (descr ""))
+	(lib (name "Adafruit 2.8 TFT Breakout v2-import-fps") (type "KiCad") (uri "/Users/zoe/Desktop/adafruit_import/Adafruit 2.8 TFT Breakout v2-import-fps.pretty") (options "") (descr ""))
 )
