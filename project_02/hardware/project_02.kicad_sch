@@ -4772,7 +4772,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "project_02:R0603"
 			(at 232.41 122.428 90)
 			(hide yes)
 			(show_name no)
@@ -5247,7 +5247,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "project_02:R0603"
 			(at 223.012 44.45 90)
 			(hide yes)
 			(show_name no)
@@ -5571,7 +5571,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "project_02:R0603"
 			(at 232.41 110.998 90)
 			(hide yes)
 			(show_name no)
@@ -5953,7 +5953,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "project_02:R0603"
 			(at 223.012 66.04 90)
 			(hide yes)
 			(show_name no)
@@ -6886,7 +6886,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "project_02:R0603"
 			(at 232.41 137.668 90)
 			(hide yes)
 			(show_name no)
